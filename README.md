@@ -17,7 +17,7 @@ script that logs into the (wlu) sona systems participant portal + checks for new
 
 ## config
 
-update the configuration constants at top of `sonaAlert.py`:
+update the configuration constants at top of `SonaCheck.py`:
 
 ```python
 SONA_USERNAME = "your_username"
@@ -39,7 +39,7 @@ SONA_ROLE_ID = "9999999999999999999"  # optional discord role ID to ping
 
 2. add a cron entry (using full paths to the python binary + script file):
    ```cron
-   */15 * * * * /Library/Frameworks/Python.framework/Versions/3.10/bin/python3 /Users/rahnuma/Documents/scrip/sonaAlert.py >> /Users/rahnuma/Documents/scrip/sona_cron.log 2>&1
+   */15 * * * * /Library/Frameworks/Python.framework/Versions/3.10/bin/python3 /Users/rahnuma/Documents/scrip/SonaCheck.py >> /Users/rahnuma/Documents/scrip/sona_cron.log 2>&1
    ```
 
    * **schedule (`*/15 * * * *`)**: will run every 15 minutes.

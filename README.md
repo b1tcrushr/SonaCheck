@@ -47,4 +47,4 @@ SONA_ROLE_ID = "9999999999999999999"  # optional discord role ID to ping
 
 3. save + exit editor (w/ `vi`/`vim`, press `Esc`, type `:wq` + hit `Enter`)
 
-> **disclaimer**: terminal (or `cron`) needs **full disk access** (enabled in *system settings > privacy & security > full disk access*)
+> **disclaimer**: terminal/`cron` need full disk access (enabled in *system settings > privacy & security > full disk access*)

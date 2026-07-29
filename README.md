@@ -42,7 +42,7 @@ SONA_ROLE_ID = "9999999999999999999"  # optional discord role ID to ping
    */15 * * * * /Library/Frameworks/Python.framework/Versions/3.10/bin/python3 /Users/rahnuma/Documents/scrip/sonaAlert.py >> /Users/rahnuma/Documents/scrip/sona_cron.log 2>&1
    ```
 
-   * **schedule (`*/15 * * * *`)** will run every 15 minutes.
+   * **schedule (`*/15 * * * *`)**: will run every 15 minutes.
    * **logging**: output + error logs are written to specified .log file i.e. `/Users/rahnuma/Documents/scrip/sona_cron.log`.
 
 3. save + exit editor (w/ `vi`/`vim`, press `Esc`, type `:wq` + hit `Enter`)
